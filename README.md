@@ -57,7 +57,8 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=samxex&hide_border=true&background=0D0D0D&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&sideLabels=F5E6B8&currStreakNum=F5E6B8&sideNums=F5E6B8&dates=A89060" />
+  <img height="170" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" />
+  <img height="170" src="./profile-summary-card-output/github_dark/4-productive-time.svg" />
 </p>
 
 ### 📫 Contact
