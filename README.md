@@ -90,11 +90,6 @@ A smart receptionist for dental clinics: replies to patients on WhatsApp in seco
   <img src="./assets/snake.svg" alt="Contribution snake" />
 </p>
 
-### ⚡ Recent activity
-
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
-
 ### 📫 Contact
 
 <p align="center">

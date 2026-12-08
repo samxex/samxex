@@ -1,5 +1,4 @@
-# Every day: draws the contribution snake (private work included, through CARDS_TOKEN)
-# and refreshes the "Recent activity" list in the README.
+# Every day: draws the contribution snake (private work included, through CARDS_TOKEN).
 name: Profile extras
 
 on:
@@ -35,10 +34,3 @@ jobs:
           git pull --rebase origin main
           git push origin HEAD:main
 
-      - name: Recent activity
-        uses: jamesgeorge007/github-activity-readme@master
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          MAX_LINES: 5
-          COMMIT_MSG: "Update recent activity"
