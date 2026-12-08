@@ -1,6 +1,5 @@
-<!-- Animated gold banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:3a2c0a,100:D4AF37&height=200&section=header&text=Samo7aa&fontSize=70&fontColor=F5E6B8&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer&descAlignY=58&descSize=20" />
+  <img src="./assets/banner.svg" width="100%" alt="Samo7aa — full-stack developer" />
 </p>
 
 <!-- Typing effect -->
@@ -21,6 +20,13 @@
   <img src="https://komarev.com/ghpvc/?username=samxex&color=D4AF37&style=flat-square&label=Profile+views" />
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Bot%20online-24%2F7-1F4E5F?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Discord%20servers-2-1F4E5F?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Members%20served-10k%2B-1F4E5F?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Automated%20tests-697-1F4E5F?style=for-the-badge" />
+</p>
+
 ---
 
 ### 👋 About me
@@ -30,14 +36,38 @@
 - 🌐 Web applications with **Node.js + Express**, clean dashboards and mobile-friendly pages.
 - 🇪🇬 مطوّر من مصر، أعمل على بناء أنظمة متكاملة وعملية تخدم مستخدمين حقيقيين.
 
-### 🚧 What I'm building
+### 🔨 Right now
 
-> The source code is **private** — but you can see them live:
+- 🏪 **Serial Store**: a ticket-based Discord marketplace with automated payments, seller stores and a full admin website
+- 🦷 **DentalFlow**: an AI receptionist that answers clinic patients on WhatsApp and books their appointments
+- 🎙️ A voice AI assistant for Discord calls
 
-| Project | What it is | Stack |
-|---|---|---|
-| 🏪 **[Serial Store](https://serial.sstores.workers.dev)** | A ticket-based Discord marketplace: seller stores, product catalog, automated payments, coupons and a full admin website | Discord.js · Express · MongoDB |
-| 🦷 **[DentalFlow](https://dentalflow-sooty.vercel.app/)** | A management system for dental clinics | Node.js · Web |
+### 🚧 Projects
+
+> The source code is **private**, but both are live:
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://serial.sstores.workers.dev"><img src="./assets/serial-store-home.jpg" alt="Serial Store home page" /></a>
+<h4>🏪 <a href="https://serial.sstores.workers.dev">Serial Store</a></h4>
+Order from verified sellers and get a serial number you can prove. Seller stores, product catalog, ProBot + LTC payments, coupons, and an admin website.<br/>
+<sub><b>Discord.js · Express · MongoDB · Cloudflare</b></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://dentalflow-sooty.vercel.app/"><img src="./assets/dentalflow.jpg" alt="DentalFlow home page" /></a>
+<h4>🦷 <a href="https://dentalflow-sooty.vercel.app/">DentalFlow</a></h4>
+A smart receptionist for dental clinics: replies to patients on WhatsApp in seconds, books them into free slots, and shows the day's schedule in one place.<br/>
+<sub><b>Node.js · AI · WhatsApp · Vercel</b></sub>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+<a href="https://serial.sstores.workers.dev/products"><img src="./assets/serial-store-products.jpg" width="70%" alt="Serial Store product catalog" /></a><br/>
+<sub>Serial Store product catalog, with search, filters and real ratings</sub>
+</td>
+</tr>
+</table>
 
 ### 🧰 Tech stack
 
@@ -56,6 +86,15 @@
   <img height="170" src="./profile-summary-card-output/github_dark/4-productive-time.svg?v=2" />
 </p>
 
+<p align="center">
+  <img src="./assets/snake.svg" alt="Contribution snake" />
+</p>
+
+### ⚡ Recent activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
 ### 📫 Contact
 
 <p align="center">
@@ -65,5 +104,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D4AF37,50:3a2c0a,100:0d0d0d&height=110&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C9A55A,50:1F4E5F,100:0B1E26&height=110&section=footer" />
 </p>

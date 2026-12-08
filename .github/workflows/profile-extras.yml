@@ -1,0 +1,44 @@
+# Every day: draws the contribution snake (private work included, through CARDS_TOKEN)
+# and refreshes the "Recent activity" list in the README.
+name: Profile extras
+
+on:
+  schedule:
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extras:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Draw the snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.CARDS_TOKEN }}
+          outputs: |
+            dist/snake.svg?color_snake=#C9A55A&color_dots=#11232B,#174A5C,#1F6B80,#3E9AAE,#E9CF8A&color_dot_border=#0B1E26
+
+      - name: Save the snake
+        run: |
+          mkdir -p assets
+          cp dist/snake.svg assets/snake.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/snake.svg
+          git diff --cached --quiet || git commit -m "Update contribution snake"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - name: Recent activity
+        uses: jamesgeorge007/github-activity-readme@master
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          MAX_LINES: 5
+          COMMIT_MSG: "Update recent activity"

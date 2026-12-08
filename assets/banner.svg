@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1E26"/>
+      <stop offset="0.55" stop-color="#123847"/>
+      <stop offset="1" stop-color="#1F4E5F"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A9822F"/>
+      <stop offset="0.5" stop-color="#E9CF8A"/>
+      <stop offset="1" stop-color="#A9822F"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#E9E0CF" stroke-opacity="0.06"/>
+    </pattern>
+    <style>
+      .t { font: 700 64px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #F4ECDD; }
+      .s { font: 500 22px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #E9E0CF; opacity: .85; }
+      .m { font: 600 18px 'Consolas', 'Menlo', monospace; fill: #E9CF8A; }
+      .ring { transform-origin: 1010px 130px; animation: spin 40s linear infinite; }
+      .fade { animation: fade 1.2s ease-out both; }
+      .fade2 { animation: fade 1.2s .3s ease-out both; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    </style>
+  </defs>
+  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#grid)"/>
+  <g class="ring" fill="none">
+    <circle cx="1010" cy="130" r="96" stroke="#E9E0CF" stroke-opacity=".18" stroke-width="2"/>
+    <circle cx="1010" cy="130" r="80" stroke="url(#gold)" stroke-width="2" stroke-dasharray="4 10"/>
+    <circle cx="1010" cy="130" r="62" stroke="#E9E0CF" stroke-opacity=".12" stroke-width="10"/>
+  </g>
+  <rect x="930" y="112" width="160" height="36" rx="10" fill="#0F3445" stroke="#C9A55A" stroke-width="1.5"/>
+  <text x="1010" y="136" text-anchor="middle" class="m">SS-000054</text>
+  <g class="fade">
+    <text x="70" y="118" class="t">Samo7aa</text>
+    <rect x="72" y="138" width="90" height="4" rx="2" fill="url(#gold)"/>
+  </g>
+  <text x="70" y="182" class="s fade2">Full-stack developer · Discord systems · Web apps that real people use</text>
+</svg>
