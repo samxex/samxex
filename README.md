@@ -36,7 +36,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| 🏪 **[Serial Store](https://discord.gg/UrqtGGe8G)** | A ticket-based Discord marketplace: seller stores, product catalog, automated payments, coupons and a full admin website | Discord.js · Express · MongoDB |
+| 🏪 **[Serial Store](https://serial.sstores.workers.dev)** | A ticket-based Discord marketplace: seller stores, product catalog, automated payments, coupons and a full admin website | Discord.js · Express · MongoDB |
 | 🦷 **[DentalFlow](https://dentalflow-sooty.vercel.app/)** | A management system for dental clinics | Node.js · Web |
 
 ### 🧰 Tech stack
@@ -48,29 +48,23 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=samxex&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0d0d0d&title_color=D4AF37&icon_color=D4AF37&text_color=F5E6B8" />
-  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=samxex&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=D4AF37&text_color=F5E6B8" />
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" />
+</p>
+
+<p align="center">
+  <img height="170" src="./profile-summary-card-output/github_dark/3-stats.svg" />
+  <img height="170" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=samxex&hide_border=true&background=0D0D0D&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37&sideLabels=F5E6B8&currStreakNum=F5E6B8&sideNums=F5E6B8&dates=A89060" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph-kohl-eight.vercel.app/graph?username=samxex&bg_color=0d0d0d&color=F5E6B8&line=D4AF37&point=F5E6B8&area=true&area_color=D4AF37&hide_border=true" />
-</p>
-
-### 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy-dun-kappa-87.vercel.app/?username=samxex&theme=gruvbox&no-frame=true&no-bg=true&margin-w=8&column=7" />
-</p>
-
 ### 📫 Contact
 
 <p align="center">
   <a href="https://discord.com/users/727848228824940634"><img src="https://img.shields.io/badge/Discord-0d0d0d?style=for-the-badge&logo=discord&logoColor=D4AF37" /></a>
-  <a href="https://discord.gg/UrqtGGe8G"><img src="https://img.shields.io/badge/Serial%20Store-0d0d0d?style=for-the-badge&logo=discord&logoColor=D4AF37" /></a>
+  <a href="https://serial.sstores.workers.dev"><img src="https://img.shields.io/badge/Serial%20Store-0d0d0d?style=for-the-badge&logo=googlechrome&logoColor=D4AF37" /></a>
   <a href="https://dentalflow-sooty.vercel.app/"><img src="https://img.shields.io/badge/DentalFlow-0d0d0d?style=for-the-badge&logo=vercel&logoColor=D4AF37" /></a>
 </p>
 
