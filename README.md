@@ -48,12 +48,12 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" />
+  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg?v=2" />
 </p>
 
 <p align="center">
-  <img height="170" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" />
-  <img height="170" src="./profile-summary-card-output/github_dark/4-productive-time.svg" />
+  <img height="170" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg?v=2" />
+  <img height="170" src="./profile-summary-card-output/github_dark/4-productive-time.svg?v=2" />
 </p>
 
 ### 📫 Contact
