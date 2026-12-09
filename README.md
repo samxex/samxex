@@ -90,7 +90,7 @@ A smart receptionist for dental clinics: replies to patients on WhatsApp in seco
   <img src="./assets/snake.svg" alt="Contribution snake" />
 </p>
 
-### 📫 Contact
+### 📫 Link
 
 <p align="center">
   <a href="https://discord.com/users/727848228824940634"><img src="https://img.shields.io/badge/Discord-0d0d0d?style=for-the-badge&logo=discord&logoColor=D4AF37" /></a>
