@@ -31,6 +31,7 @@
 
 ### 👋 About me
 
+- 🎨 Owner of **[S7 Studio](https://www.behance.net/sameh30)**: motion, ads and brand identity.
 - 🛠️ I build complete products — from the **database** to the **API** to the **interface** people use every day.
 - 🤖 Specialized in **Discord systems**: ticket platforms, marketplaces, automated payments and admin dashboards.
 - 🌐 Web applications with **Node.js + Express**, clean dashboards and mobile-friendly pages.
@@ -69,6 +70,31 @@ A smart receptionist for dental clinics: replies to patients on WhatsApp in seco
 </tr>
 </table>
 
+### 🎨 S7 Studio
+
+<p align="center">
+<a href="https://www.behance.net/sameh30"><img src="./assets/s7-studio.svg" width="100%" alt="S7 Studio" /></a>
+</p>
+
+**S7 Studio** is my own studio for **motion, ads and brand identity**. I design the brand, and I build the product behind it.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.behance.net/gallery/260396519/DentalFlow-Brand-Identity"><img src="./assets/behance-dentalflow.jpg" alt="DentalFlow brand identity" /></a>
+<h4><a href="https://www.behance.net/gallery/260396519/DentalFlow-Brand-Identity">DentalFlow: brand identity</a></h4>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.behance.net/gallery/260394067/Marsa-Al-Qarsh-"><img src="./assets/behance-marsa.jpg" alt="Marsa Al-Qarsh restaurant identity" /></a>
+<h4><a href="https://www.behance.net/gallery/260394067/Marsa-Al-Qarsh-">Marsa Al-Qarsh: seafood restaurant identity</a></h4>
+</td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://www.behance.net/sameh30"><img src="https://img.shields.io/badge/See%20all%20work%20on%20Behance-0d0d0d?style=for-the-badge&logo=behance&logoColor=D4AF37" alt="Behance" /></a>
+</p>
+
 ### 🧰 Tech stack
 
 <p align="center">
@@ -94,6 +120,7 @@ A smart receptionist for dental clinics: replies to patients on WhatsApp in seco
 
 <p align="center">
   <a href="https://discord.com/users/727848228824940634"><img src="https://img.shields.io/badge/Discord-0d0d0d?style=for-the-badge&logo=discord&logoColor=D4AF37" /></a>
+  <a href="https://www.behance.net/sameh30"><img src="https://img.shields.io/badge/Behance-0d0d0d?style=for-the-badge&logo=behance&logoColor=D4AF37" /></a>
   <a href="https://serial.sstores.workers.dev"><img src="https://img.shields.io/badge/Serial%20Store-0d0d0d?style=for-the-badge&logo=googlechrome&logoColor=D4AF37" /></a>
   <a href="https://dentalflow-sooty.vercel.app/"><img src="https://img.shields.io/badge/DentalFlow-0d0d0d?style=for-the-badge&logo=vercel&logoColor=D4AF37" /></a>
 </p>
