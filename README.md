@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Samo7aa — full-stack developer" />
+  <img src="./assets/banner.svg" width="100%" alt="Samo7aa — S7 Studio" />
 </p>
 
 <!-- Typing effect -->
 <p align="center">
   <a href="https://github.com/samxex">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=D4AF37&center=true&vCenter=true&width=560&lines=Full-Stack+Developer;Discord+Bots+%E2%80%A2+Web+Apps+%E2%80%A2+Dashboards;Building+real+products%2C+end+to+end" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=D4AF37&center=true&vCenter=true&width=560&lines=Owner+of+S7+Studio;Discord+Bots+%E2%80%A2+Web+Apps+%E2%80%A2+Dashboards;Building+real+products%2C+end+to+end" alt="Typing SVG" />
   </a>
 </p>
 
