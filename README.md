@@ -80,13 +80,17 @@ A smart receptionist for dental clinics: replies to patients on WhatsApp in seco
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <a href="https://www.behance.net/gallery/260396519/DentalFlow-Brand-Identity"><img src="./assets/behance-dentalflow.jpg" alt="DentalFlow brand identity" /></a>
-<h4><a href="https://www.behance.net/gallery/260396519/DentalFlow-Brand-Identity">DentalFlow: brand identity</a></h4>
+<h4><a href="https://www.behance.net/gallery/260396519/DentalFlow-Brand-Identity">DentalFlow: AI receptionist</a></h4>
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <a href="https://www.behance.net/gallery/260394067/Marsa-Al-Qarsh-"><img src="./assets/behance-marsa.jpg" alt="Marsa Al-Qarsh restaurant identity" /></a>
-<h4><a href="https://www.behance.net/gallery/260394067/Marsa-Al-Qarsh-">Marsa Al-Qarsh: seafood restaurant identity</a></h4>
+<h4><a href="https://www.behance.net/gallery/260394067/Marsa-Al-Qarsh-">Marsa Al-Qarsh: seafood restaurant</a></h4>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.behance.net/gallery/260591155/BedRock-Programming-Language-Identity"><img src="./assets/behance-bedrock.jpg" alt="BedRock programming language identity" /></a>
+<h4><a href="https://www.behance.net/gallery/260591155/BedRock-Programming-Language-Identity">BedRock: programming language</a></h4>
 </td>
 </tr>
 </table>
